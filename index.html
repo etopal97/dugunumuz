@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Düğünümüze Davetlisiniz</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --ana-renk: #ff7eb3; /* Yaz pembesi */
+            --ikinci-renk: #65d4a1; /* Yaprak yeşili */
+            --arka-plan: #fffaf0; /* Krem */
+        }
+        body { 
+            font-family: 'Montserrat', sans-serif; 
+            margin: 0; 
+            background-color: var(--arka-plan); 
+            color: #444; 
+            background-image: url('https://www.transparenttextures.com/patterns/floral-paper.png'); /* Hafif çiçek dokusu */
+        }
+        .container { max-width: 600px; margin: 0 auto; padding: 20px; text-align: center; }
+        
+        .header { 
+            padding: 60px 20px; 
+            background: white; 
+            border-radius: 0 0 50% 50% / 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+        h1 { font-family: 'Dancing Script', cursive; font-size: 3.5rem; color: var(--ana-renk); margin: 10px 0; }
+        h2 { font-weight: 300; letter-spacing: 3px; text-transform: uppercase; }
+
+        .info-box { 
+            background: white; 
+            padding: 30px; 
+            margin: 30px 0; 
+            border-left: 5px solid var(--ikinci-renk);
+            border-radius: 15px;
+            box-shadow: 5px 5px 15px rgba(0,0,0,0.02);
+        }
+        
+        .note { 
+            font-style: italic; 
+            font-size: 0.9rem; 
+            color: #777; 
+            margin-top: 20px;
+            padding: 15px;
+            border-top: 1px dashed #ddd;
+        }
+
+        .btn { 
+            display: inline-block;
+            background: var(--ana-renk); 
+            color: white; 
+            padding: 15px 30px; 
+            text-decoration: none; 
+            border-radius: 30px; 
+            font-weight: bold;
+            transition: transform 0.3s;
+            margin-top: 20px;
+        }
+        .btn:hover { transform: scale(1.05); }
+
+        .lcv-form { 
+            background: #fff; 
+            padding: 25px; 
+            border-radius: 20px; 
+            margin-top: 40px;
+            border: 2px solid var(--ana-renk);
+        }
+        input, select { width: 100%; padding: 12px; margin: 10px 0; border: 1px solid #ddd; border-radius: 8px; box-sizing: border-box; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+            <h2>Biz Evleniyoruz</h2>
+            <h1>Ayşe & Ali</h1>
+            <p>Hayatımızın en anlamlı gününde sizleri de aramızda görmekten mutluluk duyarız.</p>
+        </div>
+
+        <div class="info-box">
+            <h3>📅 Tarih & Saat</h3>
+            <p>15 Ağustos 2026, Cumartesi</p>
+            <p>Saat: 19:30</p>
+            
+            <h3>📍 Mekan</h3>
+            <p>Deniz Kenarı Restoranı, İzmir</p>
+            <a href="https://maps.google.com" class="btn" target="_blank">📍 Haritada Gör</a>
+        </div>
+
+        <div class="info-box" style="border-left-color: var(--ana-renk);">
+            <h3>ℹ️ Önemli Notlar</h3>
+            <p>🍴 Törenimiz yemeklidir.</p>
+            <p>👗 Kıyafet Konsepti: Renkli ve Şık Yazlık</p>
+            <div class="note">
+                * Davetiyemiz 2 kişiliktir. <br>
+                * Mekan kısıtlamaları nedeniyle bu özel günümüzü sadece yetişkinlerle paylaşabileceğiz, anlayışınız için teşekkür ederiz.
+            </div>
+        </div>
+
+        <div class="lcv-form">
+            <h3>💌 LCV (Katılım Durumu)</h3>
+            <p>Lütfen en geç 1 Ağustos'a kadar bildiriniz.</p>
+            <form action="mailto:senin-epostan@gmail.com" method="post" enctype="text/plain">
+                <input type="text" name="İsim" placeholder="Adınız Soyadınız" required>
+                <select name="Durum">
+                    <option value="Gelecek">Geleceğim</option>
+                    <option value="Gelemiyor">Gelemiyorum</option>
+                </select>
+                <button type="submit" class="btn" style="border:none; cursor:pointer; width: 100%;">Gönder</button>
+            </form>
+        </div>
+
+        <p style="margin: 40px 0; color: #aaa;">✨ Bir ömür boyu mutluluğa... ✨</p>
+    </div>
+
+</body>
+</html>
